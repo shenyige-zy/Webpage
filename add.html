@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="添加新任务。">
+    <title>添加任务 - 个人待办事项管理系统</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header><h1>📝 个人待办事项管理系统</h1></header>
+    
+    <nav>
+        <div class="nav-container">
+            <button class="hamburger" id="hamburger">☰ 菜单</button>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">系统首页</a></li>
+                <li><a href="list.html">我的待办</a></li>
+                <li><a href="add.html" class="active">添加任务</a></li>
+                <li><a href="about.html">关于系统</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <section>
+            <h2>添加新任务</h2>
+            <form id="task-form">
+                <div class="form-group">
+                    <label for="task-title">任务标题 (必填):</label>
+                    <input type="text" id="task-title" required placeholder="例如：写实验报告">
+                </div>
+                <div class="form-group">
+                    <label for="task-date">截止日期:</label>
+                    <input type="date" id="task-date">
+                </div>
+                <div class="form-group">
+                    <label for="task-priority">优先级:</label>
+                    <select id="task-priority">
+                        <option value="high">高</option>
+                        <option value="medium" selected>中</option>
+                        <option value="low">低</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="task-desc">备注说明:</label>
+                    <textarea id="task-desc" rows="4"></textarea>
+                </div>
+                <button type="submit" class="btn">提交保存</button>
+            </form>
+        </section>
+    </main>
+
+    <footer><p>&copy; 2026 个人待办事项管理系统 | 沈一歌</p></footer>
+    
+    <button id="back-to-top">↑</button>
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="个人待办事项管理系统首页。">
+    <title>首页 - 个人待办事项管理系统</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>📝 个人待办事项管理系统</h1>
+    </header>
+
+    <!-- 响应式导航栏 -->
+    <nav>
+        <div class="nav-container">
+            <button class="hamburger" id="hamburger">☰ 菜单</button>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html" class="active">系统首页</a></li>
+                <li><a href="list.html">我的待办</a></li>
+                <li><a href="add.html">添加任务</a></li>
+                <li><a href="about.html">关于系统</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <section>
+            <h2>今日数据概览</h2>
+            <p>欢迎回来！今天也要加油哦。</p>
+        </section>
+        
+        <section>
+            <h2>快捷操作</h2>
+            <!-- 使用 Grid 布局的卡片 -->
+            <div class="grid-container">
+                <div class="card">
+                    <h3>📌 查看列表</h3>
+                    <p>查看您目前所有未完成与已完成的待办事项。</p>
+                    <br>
+                    <a href="list.html" class="btn" style="text-align:center; text-decoration:none; display:block;">前往列表</a>
+                </div>
+                <div class="card">
+                    <h3>➕ 添加任务</h3>
+                    <p>记录新的任务，规划您的一天。</p>
+                    <br>
+                    <a href="add.html" class="btn" style="text-align:center; text-decoration:none; display:block;">去添加</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 个人待办事项管理系统 |沈一歌</p>
+    </footer>
+
+    <button id="back-to-top">↑</button>
+    <script src="js/main.js"></script>
+</body>
+</html>
